@@ -1,0 +1,3 @@
+{"name":"passion-to-profession","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start","typecheck":"tsc --noEmit"},
+"dependencies":{"next":"~15.5.9","react":"^19.1.2","react-dom":"^19.1.2","@supabase/ssr":"^0.7.0","@supabase/supabase-js":"^2.57.0"},
+"devDependencies":{"typescript":"^5.9.0","@types/node":"^22","@types/react":"^19","@types/react-dom":"^19","tailwindcss":"^4.1.0","@tailwindcss/postcss":"^4.1.0"}}

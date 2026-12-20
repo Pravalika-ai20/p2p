@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@theme { --color-navy: #0f1e3d; --color-leaf: #0f7a4f; --color-mint: #e8f5ee; --font-sans: "Noto Sans", "Noto Sans Telugu", "Noto Sans Devanagari", system-ui, sans-serif; }
+@layer base {
+  body { @apply bg-white text-navy; }
+  h1 { @apply text-4xl font-bold md:text-6xl; }
+  h2 { @apply mb-3 text-2xl font-bold; }
+  input, select, textarea { @apply w-full rounded-md border border-slate-300 p-3; }
+}
+@utility btn { @apply inline-block cursor-pointer rounded-md bg-leaf px-5 py-3 font-semibold text-white hover:bg-navy; }
+@utility wrap { @apply mx-auto max-w-5xl px-4 py-10; }
